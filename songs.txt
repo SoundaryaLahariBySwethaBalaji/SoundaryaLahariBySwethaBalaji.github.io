@@ -31,11 +31,11 @@
 #  "Slokam 07" for that one.
 #
 # ------------------------------------------------------------
-#  ADDING SLOKAM 55
-#  1. Upload the recording, named 55.m4a. There are no folders -
+#  ADDING SLOKAM 69
+#  1. Upload the recording, named 69.m4a. There are no folders -
 #     everything sits together in the one place.
-#  2. Add one line down at the bottom:   55 | Title here |
-#  That is all. The page finds 55.m4a on its own.
+#  2. Add one line down at the bottom:   69 | Title here |
+#  That is all. The page finds 69.m4a on its own.
 #
 # ------------------------------------------------------------
 #  TAGS - still to come from Swetha
@@ -59,7 +59,7 @@
 #  The dhyanam and Slokam 01 start every playlist automatically.
 #  Do not tag them to make that happen - the page already does it.
 #
-#  All 55 recordings are here: the dhyanam, then 1 through 54.
+#  All 69 recordings are here: the dhyanam, then 1 through 68.
 # ============================================================
 
 0 | Dhyanam  | important
@@ -68,53 +68,66 @@
 3 | Avidyanam anta-stimira-mihira dvipa | 
 4 | Tvadanyah panibhyam | anxiety, important
 5 | Haristvaamaaradhya | 
-6 | Dhanurpaushpam maurvi | 
-7 | Kvanat kanchi dama | important
+6 | Dhanurpaushpam maurvi | progeny
+7 | Kvanat kanchi dama | important, destroy enemies
 8 | Sudhasindhor madhye suravitapi | important
-9 | Mahim muladhare | safe travels
+9 | Mahim muladhare | safe travels, ashtaishwara siddhi
 10 | Sudhadharaasaraaish | health
-11 | Chaturbhihi shrikanthaih shiva | children, important
+11 | Chaturbhihi shrikanthaih shiva | children, important, progeny
 12 | Tvadiyam saundaryam tuhinagiri | 
-13 | Naram varshiyamsam nayana | important
-14 | Kshitau shat panchashad | important
-15 | Sharajjyotsna shuddham | important
-16 | Kavindranam chetah kamala | important
-17 | Savitribhir vacham | important, health, children
-18 | Tanucchayabhiste taruna | 
-19 | Mukham bindum kritva | 
-20 | Kirantimangebhyah | 
-21 | Tatillekha tanvim |sarva siddhi 
-22 | Bhavani tvam dase | 
+13 | Naram varshiyamsam nayana | 
+14 | Kshitau shat panchashad | important, children's education, disease cure
+15 | Sharajjyotsna shuddham | important, children's education
+16 | Kavindranam chetah kamala | important, children's education
+17 | Savitribhir vacham | important, health, children's education 
+18 | Tanucchayabhiste taruna | kaama jayam
+19 | Mukham bindum kritva | important, kaama jayam
+20 | Kirantimangebhyah | important, viral fever, disease cure
+21 | Tatillekha tanvim |sarva siddhi, important 
+22 | Bhavani tvam dase |important, sarva siddhi
 23 | Tvaya hritva vamam | 
-24 | Jagatsute dhata | 
+24 | Jagatsute dhata | fear removal
 25 | Trayanam devanam |work 
-26 | Virinchih panchatvam | 
-27 | Japo jalpah shilpam | 
+26 | Virinchih panchatvam | destroy enemies
+27 | Japo jalpah shilpam | important
 28 | Sudhamapyaasvadya | partner's health, important
-29 | Kiritam vairincham |smooth labour, important 
+29 | Kiritam vairincham |smooth labour, important, progeny
 30 | Svadehodbhutabhihi ghrinibhih | 
-31 | Chatushshashtya tantraih sakalam | skin
-32 | Shivah shaktih kamah | skin
-33 | Smaram yonim lakshmim | skin
-34 | Shariram tvam shambhoh | skin, compatibility
-35 | Manastvam vyoma | skin
-36 | Tavaajna chakrastham | skin
-37 | Vishuddhau te shuddha | 
+31 | Chatushshashtya tantraih sakalam | skin, health
+32 | Shivah shaktih kamah | skin, important, health, success, deergaayul
+33 | Smaram yonim lakshmim | skin, important, health
+34 | Shariram tvam shambhoh | skin, compatibility, important, health
+35 | Manastvam vyoma | skin, health, tb cure
+36 | Tavaajna chakrastham | skin, disease cure
+37 | Vishuddhau te shuddha | fear removal
 38 | Samunmilat samvit kamala | 
-39 | Tava svadhishthane hutavaham | 
-40 | Tatittvantam shaktya |Lakshmi's blessings 
+39 | Tava svadhishthane hutavaham | good dreams
+40 | Tatittvantam shaktya |Lakshmi's blessings, good dreams
 41 | Tavaadhare mule | 
-42 | Gatairmanikya tvam | important
+42 | Gatairmanikya tvam | important, viral fever
 43 | Dhunotu dhvantam | important, anxiety
-44 | Tanotu kshemam nastava | important
-45 | Aralaih svabhavyat |important 
-46 | Lalatam lavanya | success
+44 | Tanotu kshemam nastava | important, disease cure
+45 | Aralaih svabhavyat | Lakshmi's blessings
+46 | Lalatam lavanya | progeny, wishes fulfillment
 47 | Bhruvau bhugne kimchit| success
-48 | Ahah sute savyam |important, work 
-49 | Vishala kalyani | 
-50 | Kavinam samdarbhastabaka |important 
-51 | Shive shringaraardra |important 
-52 | Gate karnaabhyarnam | 
-53 | Vibhakta traivarnyam | 
-54 | Pavitri kartum nah | 
-55 | Nimeshonmeshaabhyaam | important, family, children
+48 | Ahah sute savyam |important, work, Navagruha dosha nivrutti, eyes
+49 | Vishala kalyani | eyes, success
+50 | Kavinam samdarbhastabaka |important, children's welfare, eyes
+51 | Shive shringaraardra |important, eyes
+52 | Gate karnaabhyarnam | eyes, kaama jayam
+53 | Vibhakta traivarnyam | eyes, sarva jana vashyam
+54 | Pavitri kartum nah | eyes, kidney
+55 | Nimeshonmeshaabhyaam | important, family, children's welfare, eyes
+56 | Tavaaparne karne | important, eyes 
+57 | Drusha draadheeyasya | important, eyes, sakala sowbhagyam
+58 | Araalam te paaliyugalam | kaama jayam, disease cure
+59 | Sphurad ganda bhoga pratiphalita |sarva jana vashyam 
+60 | Saraswatya sooktihi | good vibes, speech
+61 | Asow nasavamshaha |Lakshmi's blessings
+62 | Prakrutyaaraktayastava | sleep
+63 | Smita jyostna jaalam |sarva jana vashyam
+64 | Avishraantam | pleasant words, Saraswati's blessings, knowledge
+65 | Rane jitva daityaan | pleasant words
+66 | Vipanchyaa gaayanti | musical mastery
+67 | Karaagrena sprushtam |Lakshmi's smile
+68 | Bhujaashleshaannityam |Raaja vashyam
