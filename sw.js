@@ -20,6 +20,7 @@ const SHELL_FILES = [
   "./",
   "./index.html",
   "./songs.txt",
+  "./lyrics.txt",
   "./manifest.webmanifest",
   "./icon-192.png",
   "./icon-512.png"
@@ -117,7 +118,8 @@ self.addEventListener("fetch", e => {
   if(url.origin !== self.location.origin) return;
 
   const isAudio    = url.pathname.endsWith(".m4a");
-  const isSongList = url.pathname.endsWith("songs.txt");
+  const isSongList = url.pathname.endsWith("songs.txt")
+                  || url.pathname.endsWith("lyrics.txt");
   const isPage     = req.mode === "navigate";
 
   if(isAudio){
